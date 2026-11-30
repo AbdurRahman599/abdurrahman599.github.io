@@ -28,7 +28,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       "Prompt engineering",
       "Structured JSON output",
-      "Multi-model orchestration & fallback (OpenRouter, Gemini, GPT-4o)",
+      "Cross-vendor orchestration & fallback (OpenRouter; Gemini, Claude, GPT)", "Model benchmarking (cost, latency)",
       "Grounding & hallucination safeguards",
       "Token & cost monitoring",
       "Agentic development (Claude Code, Codex, Copilot custom agents)",

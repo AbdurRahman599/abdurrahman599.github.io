@@ -25,7 +25,7 @@ const areas: Area[] = [
     title: "LLM systems",
     body: "LLM features that are safe to put in front of staff: constrained outputs, explicit confidence, and hard limits on cost and hallucination.",
     points: [
-      "Multi-model fallback (Gemini → GPT-4o → GPT-4o-mini)",
+      "Cross-vendor fallback (Gemini → Claude → GPT)",
       "Temperature-0 structured JSON outputs",
       "Grounding guards · rate and cost caps",
       "Agentic development with Claude Code, Codex, Copilot agents",

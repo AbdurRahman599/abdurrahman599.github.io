@@ -44,7 +44,7 @@ export const projects: Project[] = [
     contributions: [
       {
         title: "LLM document pipeline",
-        body: "Multimodal classification and auto-renaming of every uploaded student document. Requests go through OpenRouter with a fallback chain (Gemini 2.0 Flash → GPT-4o → GPT-4o-mini) and escalate to a stronger model when confidence falls below 0.8 or the label is “Other”. Prompts run at temperature 0 with a JSON object output ({label, confidence, reason}) over a ~32-label enum. Provider data collection is denied (zero-retention routing for personal data). It runs as an idempotent queued job and also drives passport verification.",
+        body: "Multimodal classification and auto-renaming of every uploaded student document. Requests go through OpenRouter with a cross-vendor fallback chain (Gemini 3.5 Flash-Lite → Claude Haiku 5.5 → GPT-5.4-mini) and escalate to a stronger model from a different vendor (Claude Sonnet 5.5) when confidence falls below 0.8 or the label is “Other”. I benchmarked 8 models on the exact production prompt before the switch: the new chain costs about 2–4× less per document and cut image latency from 6.6 s to 2.4 s in benchmarks, and it replaced a primary model the provider had retired. Accuracy on a labelled sample of real documents is the next step. Prompts run at temperature 0 with a JSON object output ({label, confidence, reason}) over a ~32-label enum. Provider data collection is denied (zero-retention routing for personal data). It runs as an idempotent queued job and also drives passport verification.",
       },
       {
         title: "AI counsellor chat (built, in review)",
@@ -97,7 +97,7 @@ export const projects: Project[] = [
         {
           title: "Services",
           nodes: [
-            { label: "OpenRouter LLM chain", detail: "Gemini 2.0 Flash → GPT-4o → GPT-4o-mini", emphasis: true },
+            { label: "OpenRouter LLM chain", detail: "Gemini 3.5 Flash-Lite → Claude Haiku 5.5 → GPT-5.4-mini", emphasis: true },
             { label: "Gmail API", detail: "OAuth2" },
             { label: "Document preview", detail: "LibreOffice → PDF" },
           ],

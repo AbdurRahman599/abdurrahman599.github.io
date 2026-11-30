@@ -13,7 +13,7 @@ export const experience: ExperienceRole[] = [
     summary:
       "Core engineer on the Channel Partner Panel, a production student-recruitment CRM serving 867+ staff across 17 branches and managing 44,600+ leads, 5,180+ applications and 3,937 students. Second-largest contributor (820+ commits) and most pull requests opened on the team (91).",
     highlights: [
-      "Designed the LLM document pipeline: multimodal classification and auto-renaming of every uploaded student document through an OpenRouter fallback chain (Gemini 2.0 Flash → GPT-4o → GPT-4o-mini), confidence-gated escalation and zero-retention routing for personal data.",
+      "Designed the LLM document pipeline: multimodal classification and auto-renaming of every uploaded student document through a cross-vendor OpenRouter chain (Gemini 3.5 Flash-Lite → Claude Haiku 5.5 → GPT-5.4-mini) with Claude Sonnet 5.5 escalation and zero-retention routing; benchmarked 8 models on the production prompt, 2–4× lower cost per document and image latency 6.6 s → 2.4 s.",
       "Built the AI counsellor chat: grounded reply suggestions and FAQ auto-answers with hallucination guards, rate and cost caps, token logging and least-load chat ownership with SLA escalation.",
       "Led an admin-panel security and performance audit covering permission gaps, stored XSS, IDOR and SSRF, login throttling and one-time password-reset tokens; cut the Users page from 110–170 database queries to a handful.",
       "Owned the mandatory-acknowledgement action-alert engine, lead de-duplication across three ingestion paths (5,329 duplicates flagged, 14% of leads), unified activity logging, and the first GitHub Actions deploy pipelines.",
