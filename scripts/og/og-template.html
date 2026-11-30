@@ -1,0 +1,62 @@
+<!doctype html>
+<!--
+  Source for public/og.png (1200x630). Regenerate with headless Edge/Chrome:
+  msedge --headless=new --hide-scrollbars --window-size=1200,630 --user-data-dir=<temp dir>
+         --screenshot=<repo>/public/og.png file:///<repo>/scripts/og/og-template.html
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>OG image</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      html, body { width: 1200px; height: 630px; overflow: hidden; }
+      body {
+        background: #0b1120;
+        color: #f8fafc;
+        font-family: "Segoe UI", "Inter", system-ui, sans-serif;
+        position: relative;
+      }
+      .grid {
+        position: absolute; inset: 0;
+        background-image:
+          linear-gradient(to right, rgb(148 163 184 / 0.07) 1px, transparent 1px),
+          linear-gradient(to bottom, rgb(148 163 184 / 0.07) 1px, transparent 1px);
+        background-size: 48px 48px;
+        -webkit-mask-image: linear-gradient(to bottom, black 30%, transparent);
+      }
+      .glow {
+        position: absolute; top: -260px; left: 120px; width: 900px; height: 600px; border-radius: 50%;
+        background: radial-gradient(closest-side, rgb(59 130 246 / 0.22), transparent);
+      }
+      .wrap { position: absolute; inset: 0; padding: 72px 80px; display: flex; justify-content: space-between; gap: 48px; }
+      .mono { font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; }
+      .eyebrow { font-size: 18px; letter-spacing: 0.16em; text-transform: uppercase; color: #94a3b8; display: flex; align-items: center; gap: 14px; }
+      .mark { width: 44px; height: 44px; border: 2px solid #263244; border-radius: 8px; display: grid; place-items: center; font-weight: 700; font-size: 17px; color: #f8fafc; position: relative; letter-spacing: 0; }
+      .mark::after { content: ""; position: absolute; right: -2px; top: -2px; width: 10px; height: 10px; border-top: 3px solid #3b82f6; border-right: 3px solid #3b82f6; border-top-right-radius: 8px; }
+      h1 { margin-top: 56px; font-size: 84px; line-height: 1.02; letter-spacing: -0.035em; font-weight: 650; }
+      h1 > span { display: block; }
+      h1 .muted { color: #94a3b8; }
+      h1 .dot { color: #3b82f6; }
+      .role { margin-top: 36px; font-size: 22px; color: #3b82f6; }
+      .sub { margin-top: 10px; font-size: 22px; color: #94a3b8; }
+      .photo { width: 300px; height: 300px; border-radius: 20px; border: 1px solid #263244; padding: 10px; background: #172033; align-self: center; }
+      .photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; display: block; }
+      .url { position: absolute; left: 80px; bottom: 40px; font-size: 18px; color: #94a3b8; }
+    </style>
+  </head>
+  <body>
+    <div class="grid"></div>
+    <div class="glow"></div>
+    <div class="wrap">
+      <div>
+        <div class="eyebrow mono"><span class="mark mono">AR</span> Abdur Rahman</div>
+        <h1><span>Reliable software.</span><span class="muted">Trustworthy AI<span class="dot">.</span></span></h1>
+        <p class="role mono">Software Engineer · Medical-Imaging AI Researcher</p>
+        <p class="sub">LLM systems in production · risk control for chest radiographs</p>
+      </div>
+      <div class="photo"><img src="../../public/images/profile.jpg" alt="" /></div>
+    </div>
+    <p class="url mono">abdurrahman599.github.io</p>
+  </body>
+</html>
