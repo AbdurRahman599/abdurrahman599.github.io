@@ -1,4 +1,4 @@
-import { Mail } from "lucide-react";
+import { GraduationCap, Mail } from "lucide-react";
 import type { SocialLink } from "@/types/content";
 import { GitHubIcon, LinkedInIcon, OrcidIcon } from "./brand-icons";
 
@@ -10,6 +10,8 @@ export function SocialIcon({ icon, className }: { icon: SocialLink["icon"]; clas
       return <LinkedInIcon className={className} />;
     case "orcid":
       return <OrcidIcon className={className} />;
+    case "scholar":
+      return <GraduationCap className={className} aria-hidden="true" />;
     default:
       return <Mail className={className} aria-hidden="true" />;
   }

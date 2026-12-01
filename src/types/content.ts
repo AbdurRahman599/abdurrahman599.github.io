@@ -151,7 +151,7 @@ export interface SocialLink {
   label: string;
   href: string;
   handle: string;
-  icon: "github" | "linkedin" | "orcid" | "mail";
+  icon: "github" | "linkedin" | "orcid" | "scholar" | "mail";
 }
 
 export interface NavItem {
